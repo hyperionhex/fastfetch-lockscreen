@@ -30,7 +30,7 @@ Turns a crDroid lock screen clock into a small Linux terminal with a living eye 
 ## Install
 
 1. Install [Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext) (KernelSU) and [LSPosed](https://github.com/LSPosed/LSPosed), then restart.
-2. Install the APK, and turn on **Terminal Clock** in LSPosed with only **System UI** ticked.
+2. Download the APK from [Releases](https://github.com/hyperionhex/fastfetch-lockscreen/releases), install it, and turn on **Terminal Clock** in LSPosed with only **System UI** ticked.
 3. In crDroid's settings, choose lock screen clock **style 6**. The module replaces that one style only.
 4. Restart.
 

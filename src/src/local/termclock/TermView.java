@@ -198,7 +198,10 @@ final class TermView extends View {
         @Override public void run() {
             if (!running) return;
             long now = SystemClock.uptimeMillis();
-            if (now - checked >= 1000) { checked = now; if (!attached || !interactive() || !(preview || locked())) { rest(); return; } }
+            if (now - checked >= 1000) {
+                checked = now; if (!attached || !interactive()) { rest(); return; }
+                if (!preview && !locked()) { if (SystemClock.elapsedRealtime() < 180000) { checked = 0; next(1000); } else rest(); return; }      // right after a restart the lock screen reports itself late
+            }
             if (seen()) invalidate(); else if (preview) running = false; else next(500);
         }
     };
