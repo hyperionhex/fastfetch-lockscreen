@@ -1,0 +1,1 @@
+package android.graphics; public class Typeface { public static final Typeface MONOSPACE = null; public static Typeface create(Typeface f, int s) { return null; } public static final class CustomFallbackBuilder { public CustomFallbackBuilder(android.graphics.fonts.FontFamily f) {} public Typeface build() { return null; } } }

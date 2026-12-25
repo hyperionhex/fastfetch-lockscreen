@@ -1,0 +1,12 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.termclock" android:versionCode="16" android:versionName="4.2">
+  <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="29"/>
+  <application android:label="Terminal Clock" android:hasCode="true" android:allowBackup="false">
+    <meta-data android:name="xposedmodule" android:value="true"/>
+    <meta-data android:name="xposeddescription" android:value="Turns crDroid lock screen clock style 6 into a Linux terminal"/>
+    <meta-data android:name="xposedminversion" android:value="93"/>
+    <meta-data android:name="xposedscope" android:resource="@array/scope"/>
+    <activity android:name=".Preview" android:label="Terminal Clock" android:exported="true" android:theme="@android:style/Theme.Black.NoTitleBar">
+      <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+    </activity>
+  </application>
+</manifest>

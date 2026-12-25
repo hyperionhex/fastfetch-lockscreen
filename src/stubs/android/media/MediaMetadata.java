@@ -1,0 +1,1 @@
+package android.media; public final class MediaMetadata { public CharSequence getText(String k) { return null; } public long getLong(String k) { return 0; } public android.graphics.Bitmap getBitmap(String k) { return null; } }
