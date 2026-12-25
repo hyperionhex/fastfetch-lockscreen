@@ -147,7 +147,7 @@ final class TermView extends View {
         next(400);
     }
 
-    /** Holding the tab line switches between colour and black and white. */
+    /** Holding a finger still on the clock switches between colour and black and white. */
     private final Runnable hold = new Runnable() {
         @Override public void run() {
             if (!tap || last == null) return;
@@ -165,7 +165,7 @@ final class TermView extends View {
         if (a == 0) {
             int[] p = new int[2]; getLocationOnScreen(p); tap = x >= p[0] && x < p[0] + getWidth() && y >= p[1] && y < p[1] + getHeight() && seen() && interactive() && (preview || locked());
             grip = tap ? 0 : 2; downX = x; downY = y; shift = 0; removeCallbacks(hold); last = null;
-            if (tap && term.tab(x - p[0], y - p[1]) >= 0) { last = MotionEvent.obtain(e); postDelayed(hold, 350); }
+            if (tap && !(page == Term.MUSIC && term.button(x - p[0], y - p[1]) != 9)) { last = MotionEvent.obtain(e); postDelayed(hold, 350); }
             return 0;
         }
         float dx = x - downX, dy = y - downY;

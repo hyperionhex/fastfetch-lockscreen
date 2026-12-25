@@ -24,7 +24,7 @@ Turns a crDroid lock screen clock into a small Linux terminal with a living eye 
 ## Use
 
 - **Swipe sideways** on the clock, or tap a tab name, to change page. Swiping up still unlocks.
-- **Hold the tab line** to switch between black and white and green.
+- **Hold a finger still on the clock** for about half a second to switch between black and white and green.
 - **Change the name in the prompt:** `adb shell settings put global termclock_prompt me@phone`, then turn the screen off and on.
 
 ## Install

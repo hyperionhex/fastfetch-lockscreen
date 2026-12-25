@@ -1,4 +1,4 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.termclock" android:versionCode="17" android:versionName="4.3">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.termclock" android:versionCode="18" android:versionName="4.4">
   <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="29"/>
   <application android:label="Terminal Clock" android:hasCode="true" android:allowBackup="false">
     <meta-data android:name="xposedmodule" android:value="true"/>
